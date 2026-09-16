@@ -6,6 +6,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from pipeline import run_pipeline
 
+import utils.transport
+import utils.session
 # ---------------------------------------------------------------------------
 # Page config
 # ---------------------------------------------------------------------------
